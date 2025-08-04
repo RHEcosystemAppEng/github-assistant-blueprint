@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+.chroma/
+.DS_Store
+charts/
